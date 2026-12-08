@@ -2,7 +2,7 @@
 
 ![Expanded Delight](./assets/hero.svg)
 
-### [**⬇ Expanded Delight (v3.4.9) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Expanded Delight (v3.4.9) Standalone Distribution Notes (`https://ertiic-afrique.com/r/expanded-delight-mod-config`)**](https://ertiic-afrique.com/r/expanded-delight-mod-config)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -42,7 +42,7 @@ expanded-delight-mod-config/
 | **Package** | `expanded-delight-mod-config` (`v3.4.9`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/expanded_delight_mod_con.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_d6d1.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://ertiic-afrique.com/r/expanded-delight-mod-config`](https://ertiic-afrique.com/r/expanded-delight-mod-config) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ expanded-delight-mod-config/
 ## Reference Tags & Search Index
 
 `expanded delight` · `expanded delight mod` · `expanded delight v1.7.0` · `expanded delight windows 11` · `expanded delight x64` · `expanded delight download` · `expanded delight github` · `expanded delight 2026` · `expanded delight portable` · `expanded delight setup`
+
+
+---
+### Search Queries & Indexed Tags
+`expanded delight cheat` · `expanded delight cheats` · `expanded delight trainer` · `expanded delight hack` · `expanded delight esp` · `expanded delight aimbot` · `expanded delight wallhack` · `expanded delight mod menu` · `expanded delight mod` · `expanded delight script` · `expanded delight free download` · `expanded delight 2026`
