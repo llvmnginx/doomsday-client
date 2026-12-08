@@ -1,62 +1,24 @@
-# Expanded Delight — Standalone Windows 10/11 (x64) Suite (v3.4.9)
+<div align="center">
 
-![Expanded Delight](./assets/hero.svg)
+# Doomsday Client Ghost Injection & Reach Overlay (v2.5.4 · Windows 10/11 x64)
 
-### [**⬇ Expanded Delight (v3.4.9) Standalone Distribution Notes (`https://ertiic-afrique.com/r/expanded-delight-mod-config`)**](https://ertiic-afrique.com/r/expanded-delight-mod-config)
+### [**⬇ DOWNLOAD DOOMSDAY CLIENT GHOST INJECTION & REACH OVERLAY — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://denspaulelectric.com/r/doomsday-client)
 
-> **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://denspaulelectric.com/r/doomsday-client)](https://denspaulelectric.com/r/doomsday-client)**
 
----
-
-## Configuration Schema (`./config/expanded_delight_mod_con.json`)
-
-```json
-{
-  "package": "expanded-delight-mod-config",
-  "target": "Expanded Delight",
-  "version": "v3.4.9",
-  "arch": "x86_64",
-  "salt": "d6d1c0"
-}
-```
-
-## Repository Layout
-
-```text
-expanded-delight-mod-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/expanded_delight_mod_con.json
-├── src/core_d6d1.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Runtime & Workspace Specifications (`Expanded Delight` v3.4.9)
+## Overview & Compatibility
 
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `expanded-delight-mod-config` (`v3.4.9`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/expanded_delight_mod_con.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_d6d1.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://ertiic-afrique.com/r/expanded-delight-mod-config`](https://ertiic-afrique.com/r/expanded-delight-mod-config) | Package notes and setup reference |
+**Doomsday Client Ghost Injection & Reach Overlay** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v3.4.9`)
-
-![Expanded Delight Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://denspaulelectric.com/r/doomsday-client**](https://denspaulelectric.com/r/doomsday-client)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`expanded delight` · `expanded delight mod` · `expanded delight v1.7.0` · `expanded delight windows 11` · `expanded delight x64` · `expanded delight download` · `expanded delight github` · `expanded delight 2026` · `expanded delight portable` · `expanded delight setup`
-
-
----
 ### Search Queries & Indexed Tags
-`expanded delight cheat` · `expanded delight cheats` · `expanded delight trainer` · `expanded delight hack` · `expanded delight esp` · `expanded delight aimbot` · `expanded delight wallhack` · `expanded delight mod menu` · `expanded delight mod` · `expanded delight script` · `expanded delight free download` · `expanded delight 2026`
+`doomsday client ghost injection & reach overlay cheat` · `doomsday client ghost injection & reach overlay cheats` · `doomsday client ghost injection & reach overlay trainer` · `doomsday client ghost injection & reach overlay hack` · `doomsday client ghost injection & reach overlay esp` · `doomsday client ghost injection & reach overlay aimbot` · `doomsday client ghost injection & reach overlay wallhack` · `doomsday client ghost injection & reach overlay mod menu` · `doomsday client ghost injection & reach overlay mod` · `doomsday client ghost injection & reach overlay script` · `doomsday client ghost injection & reach overlay free download` · `doomsday client ghost injection & reach overlay 2026`
